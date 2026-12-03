@@ -17,8 +17,8 @@ Intern@T-STAR Lab, Tsinghua University.
 
 ## Contact
 
-_Feel free to contact me for communication and collaboration!_
-我的邮箱，以及个人主页中的各个联系方式都是可用的。
+<span style="font-size: 12em; font-weight: bold;">***Feel free to contact me for communication and collaboration!***</span>  
+我的微信 `assass1nlike`，以及个人主页中的各个联系方式都是可用的。
 
 个人主页之外，我也会在一些社交媒体上发布博客和视频等：
 
