@@ -7,7 +7,7 @@ Intern@T-STAR Lab, Tsinghua University.
 **AI Researcher**
 
 我在科研上高度 self-motivated. 
-一大研究主线涉及 post-training, RL, 以及略冷门一些的 unlearning 和 model editing；另一主线主要有关 self-evolve, LLM evaluation, multi-agent system.
+一大研究主线涉及 post-training, RL, 以及略冷门一些的 unlearning 和 model editing；另一主线主要有关 LLM evaluation & benchmarking, AI safety.
 
 **Pure/Serious Math**
 
